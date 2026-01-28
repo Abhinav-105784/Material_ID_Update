@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4392F946-890D-4E55-9171-503DB869446F}|MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork.csproj|C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\materialidupdate_framework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4392F946-890D-4E55-9171-503DB869446F}|MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork.csproj|solutionrelative:materialidupdate_framework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4392F946-890D-4E55-9171-503DB869446F}|MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork.csproj|C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\materialidupdate_framework\\selectfileandmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4392F946-890D-4E55-9171-503DB869446F}|MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork.csproj|solutionrelative:materialidupdate_framework\\selectfileandmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4392F946-890D-4E55-9171-503DB869446F}|MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork.csproj|c:\\users\\goswamia0490\\onedrive - arcadis\\sms-automation\\materialidupdate_framework\\materialidupdate_framework\\selectfileandmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4392F946-890D-4E55-9171-503DB869446F}|MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork.csproj|solutionrelative:materialidupdate_framework\\selectfileandmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork\\Program.cs",
+              "RelativeDocumentMoniker": "MaterialIdUpdate_FrameWork\\Program.cs",
+              "ToolTip": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork\\Program.cs",
+              "RelativeToolTip": "MaterialIdUpdate_FrameWork\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T06:35:39.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SelectFileAndMaterial.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs",
+              "RelativeDocumentMoniker": "MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs",
+              "ToolTip": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs [Design]",
+              "RelativeToolTip": "MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T06:35:50.263Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SelectFileAndMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs",
+              "RelativeDocumentMoniker": "MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs",
+              "ToolTip": "C:\\Users\\goswamia0490\\OneDrive - ARCADIS\\SMS-Automation\\MaterialIdUpdate_FrameWork\\MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs",
+              "RelativeToolTip": "MaterialIdUpdate_FrameWork\\SelectFileAndMaterial.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAgwHsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T06:43:47.761Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
